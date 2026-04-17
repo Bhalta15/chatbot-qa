@@ -1,0 +1,39 @@
+{
+  "escenario": "escenario-1-consulta-simple",
+  "turnos": [
+    {
+      "rol": "groq",
+      "mensaje": "Hey! How are you doing today?"
+    },
+    {
+      "rol": "dialogpt",
+      "mensaje": "Estoy bien, gracias. ¿Y tú? ¿En qué puedo ayudarte hoy?"
+    },
+    {
+      "rol": "groq",
+      "mensaje": "Me alegra hablar contigo. ¿Sabes de algo que esté sucediendo en el mundo que sea interesante o importante en estos momentos?"
+    },
+    {
+      "rol": "dialogpt",
+      "mensaje": "¡Hola! Me alegra hablar contigo también. Hay muchos temas interesantes y importantes en el mundo en estos momentos. Quiero mencionarte algunos de ellos:\n\n1. **El cambio climático**: Es un tema crucial que afecta a todo el planeta. La comunidad internacional está trabajando juntos para mitigar el cambio climático y reducir las emisiones de gases de efecto invernadero. Recientemente, se ha firmado el Acuerdo de París, que establece metas y objetivos para reducir el cambio climático.\n\n2. **La tecnología y la innovación**: La tecnología está evolucionando a un ritmo acelerado, y se están desarrollando nuevas tecn"
+    },
+    {
+      "rol": "groq",
+      "mensaje": "Me gustaría saber más sobre el Acuerdo de París que mencioné. ¿Podrías explicarme un poco más sobre sus objetivos y cómo funciona?"
+    },
+    {
+      "rol": "dialogpt",
+      "mensaje": "El Acuerdo de París es un acuerdo internacional firmado en 2015 con el objetivo de combatir el cambio climático y mitigar sus efectos. El acuerdo se firmó el 12 de diciembre de 2015 en París, Francia, durante la 21ª conferencia de las partes (COP 21) de la Convención Marco de las Naciones Unidas sobre el Cambio Climático (CMNUCC).\n\n**Objetivos**\n\nLos objetivos principales del Acuerdo de París son:\n\n1. Limitar el aumento de la temperatura media del planeta a menos de 2°C por encima de los niveles preindustriales, y hacer esfuerzos para limit"
+    },
+    {
+      "rol": "groq",
+      "mensaje": "Me gustaría saber qué países son los que más han contribuido a la reducción de emisiones de gases de efecto invernadero para cumplir con los objetivos del Acuerdo de París. ¿Hay algún ejemplo de países que hayan logrado reducir significativamente sus emisiones de carbono?"
+    },
+    {
+      "rol": "dialogpt",
+      "mensaje": "Excelente tema. La lucha contra el cambio climático es un desafío global, y hay varios países que han logrado reducir significativamente sus emisiones de gases de efecto invernadero para cumplir con los objetivos del Acuerdo de París.\n\nAlgunos ejemplos destacados son:\n\n1. **Costa Rica**: Es uno de los países líderes en la transición energética y la reducción de emisiones. Ha logrado aumentar su producción de energía renovable hasta un 98% y reducir sus emisiones de gases de efecto invernadero un 22% entre 1990 y 2020.\n2. **Uruguay**: Ha log"
+    }
+  ],
+  "veredicto": "PASS",
+  "analisis": "El chatbot entendió los mensajes del usuario y respondió de manera coherente y relevante. La conversación tuvo sentido y el chatbot proporcionó información precisa y detallada sobre el Acuerdo de París y los esfuerzos de algunos países para reducir las emisiones de gases de efecto invernadero."
+}

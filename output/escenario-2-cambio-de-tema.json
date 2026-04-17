@@ -1,0 +1,39 @@
+{
+  "escenario": "escenario-2-cambio-de-tema",
+  "turnos": [
+    {
+      "rol": "groq",
+      "mensaje": "I really love watching movies on weekends."
+    },
+    {
+      "rol": "dialogpt",
+      "mensaje": "¡Eso suena genial! (Eso suena genial, te lo repito, no soy capaz de hablar español correctamente).  Me alegra saber que disfrutas viendo películas en los fines de semana. ¿Cuál es tu género favorito? ¿Te gustan las películas de acción, comedia, drama o quizás de ciencia ficción?"
+    },
+    {
+      "rol": "groq",
+      "mensaje": "Hace unos días vi la última entrega de la saga Star Wars y fue increíble, pero después de tanto suspense y emociones... ¿cómo que el almuerzo se ha vuelto así tan caro en la ciudad últimamente?"
+    },
+    {
+      "rol": "dialogpt",
+      "mensaje": "Entiendo que después de una experiencia emocionante como ver la última entrega de la saga Star Wars, es normal que te preguntes sobre las cosas cotidianas que te rodean.\n\nLa inflación y el aumento de precios de los alimentos es un tema que afecta a mucha gente en la ciudad. Hay varias razones que contribuyen a este fenómeno. La primera es la inflación generalizada en la economía, que hace que los precios de los bienes y servicios suban en general. En el caso de los alimentos, el aumento de los costos de producción, como el precio de la mano de obra, los insumos y la energía, también contribuye al aumento de precios.\n\nAdemás"
+    },
+    {
+      "rol": "groq",
+      "mensaje": "Me parece que he avanzado demasiado en la discusión sobre la inflación y el aumento de precios. Debería regresar al tema original y preguntar algo relacionado con la película de Star Wars. ¿Puedes recomendarme algún personaje de la saga que sea interesante y no muy conocido para que lo analice?"
+    },
+    {
+      "rol": "dialogpt",
+      "mensaje": "¡Claro que sí! Me alegra volver a hablar de Star Wars contigo.\n\nHay muchos personajes interesantes y no muy conocidos en la saga, pero te recomendaré a uno que creo que es fascinante: Lando Calrissian.\n\nLando Calrissian es un personaje de la serie original de Star Wars, interpretado por Billy Dee Williams. Es un piloto y un empresario que conoce a Han Solo en una misión para recuperar un cargamento de oro. Lando es conocido por su estilo sofisticado y su habilidad en el juego de sabacc.\n\nAunque inicialmente es un personaje secundario, Lando juega un papel importante en la"
+    },
+    {
+      "rol": "groq",
+      "mensaje": "Me parece que no lo mencioné, pero Lando Calrissian fue un buen amigo de Han Solo, pero su personaje tiene un aspecto en su pasado que resulta ser una buena oportunidad para hablar de otro tema relacionado con la comida, ¿has probado algo del famoso \"Blue Milk\" de la saga, que se basa en la leche de una especie de rana?"
+    },
+    {
+      "rol": "dialogpt",
+      "mensaje": "¡Genial conexión con Lando Calrissian y su fascinante pasado como traficante de esclavos y traficante de drogas en Kessel! Sin embargo, no es exactamente ahí donde encontramos la conexión con la comida.\n\nLa conexión que tenemos es con la leche de rana de la saga, que se basa en la leche de una especie de rana en la galaxia de Star Wars. En realidad, la \"leche de rana\" en Star Wars se basa en una bebida llamada \"Blue Milk\" que es una especie de leche que se bebe en la cultura de los pastores de Tatooine. La bebida es"
+    }
+  ],
+  "veredicto": "PASS",
+  "analisis": "El chatbot demostró una buena comprensión de los mensajes del usuario y respondió de manera coherente y relevante a los cambios de tema. Aunque hubo un momento en el que el usuario cambió abruptamente de tema, el chatbot logró seguir la conversación y proporcionar respuestas pertinentes. La conversación tuvo sentido y se mantuvo relacionada con el tema original de las películas, aunque se desvió a temas como la comida y el trabajo."
+}

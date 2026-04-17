@@ -1,0 +1,16 @@
+{
+  "name": "chatbot-qa-integration",
+  "version": "1.0.0",
+  "description": "QA Engineer Tech Test – Groq + DialoGPT chatbot integration",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "groq-sdk": "^0.9.1",
+    "node-fetch": "^3.3.2"
+  }
+}
